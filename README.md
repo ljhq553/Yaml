@@ -1,2 +1,1 @@
-# Yaml
-Mihomo配置文件
+# Mihomo 配置文件库
